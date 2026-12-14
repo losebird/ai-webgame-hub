@@ -1,60 +1,60 @@
 {
-  "at": "2026-12-09T02:10:57.338Z",
+  "at": "2026-12-14T02:15:47.077Z",
   "timings": [
     {
       "name": "GET /games/index",
       "samples": [
-        11,
-        12,
-        12,
-        12,
-        13
+        15,
+        15,
+        17,
+        17,
+        21
       ],
-      "min": 11,
-      "median": 12,
-      "max": 13,
+      "min": 15,
+      "median": 17,
+      "max": 21,
       "last": {}
     },
     {
       "name": "GET /rankings",
       "samples": [
-        9,
         10,
-        11,
-        11,
-        12
+        10,
+        12,
+        13,
+        22
       ],
-      "min": 9,
-      "median": 11,
-      "max": 12,
+      "min": 10,
+      "median": 12,
+      "max": 22,
       "last": {}
     },
     {
       "name": "POST /auth/login",
       "samples": [
-        15,
-        16,
-        17,
         18,
-        18
+        18,
+        21,
+        21,
+        23
       ],
-      "min": 15,
-      "median": 17,
-      "max": 18,
+      "min": 18,
+      "median": 21,
+      "max": 23,
       "last": {}
     },
     {
       "name": "POST /plays",
       "samples": [
-        15,
-        16,
-        16,
         17,
-        17
+        19,
+        19,
+        19,
+        21
       ],
-      "min": 15,
-      "median": 16,
-      "max": 17
+      "min": 17,
+      "median": 19,
+      "max": 21
     }
   ],
   "over": [

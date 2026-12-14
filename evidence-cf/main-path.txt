@@ -1,6 +1,6 @@
 ======== journey + timings (jiwan) ========
 [主路径] jiwan.db
-  ok  打开首页索引：156 个游戏可见
+  ok  打开首页索引：161 个游戏可见
   ok  中英文切换不回归（title_en 存在且 lang=en 生效）
   ok  详情可打开，游玩计数会变化
   ok  注册并登录，刷新后 Cookie 仍有效
@@ -9,10 +9,10 @@
   ok  审核员账号能进后台
 
 [耗时] 各打 5 次，读 X-Jiwan-Elapsed-Ms（本地墙钟，含 D1 I/O，不是生产 CPU）
-  GET /games/index: min=11ms median=12ms max=13ms samples=[11,12,12,12,13]
-  GET /rankings: min=9ms median=11ms max=12ms samples=[9,10,11,11,12]
-  POST /auth/login: min=15ms median=17ms max=18ms samples=[15,16,17,18,18]
-  POST /plays: min=15ms median=16ms max=17ms samples=[15,16,16,17,17]
+  GET /games/index: min=15ms median=17ms max=21ms samples=[15,15,17,17,21]
+  GET /rankings: min=10ms median=12ms max=22ms samples=[10,10,12,13,22]
+  POST /auth/login: min=18ms median=21ms max=23ms samples=[18,18,21,21,23]
+  POST /plays: min=17ms median=19ms max=21ms samples=[17,19,19,19,21]
   NOTE 以下接口本地墙钟中位数超过 10ms（需对照是否只是 I/O，还是 CPU 打满）：
    - GET /games/index
    - GET /rankings
@@ -20,5 +20,5 @@
    - POST /plays
 
 ALL PASS 7
-(node:496467) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:661748) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
